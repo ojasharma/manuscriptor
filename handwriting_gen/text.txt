@@ -1,0 +1,6 @@
+AAAAAAaaaaaaAAAAAaaaaaaAAAA
+Operations on Strings
+
+Define Symbol, Alphabet, String and Language.
+
+A symbol is a single basic character, like 'a' or '0'. An alphabet is a collection of symbols, like the set {0, 1}. A string is a sequence of symbols from an alphabet, like 'hello'. The empty string is a string with no symbols, often called epsilon. A language is a set of strings, for example, the set of all English words.
